@@ -1315,7 +1315,7 @@ function renderGuide(){
   <p class="chiplab">Category</p>
   <div class="chips" id="cats">${cats.map((c,i)=>`<button class="pill ${i?'':'on'}" data-c="${esc(c)}">${esc(c)}</button>`).join('')}</div>
   <div class="count" id="count"></div><div class="grid" id="gifts"></div>
-  <p class="count small">Prices and listed deals were checked December 2, 2026 and change often (especially around Black Friday). A Deals filter only shows items with a verified typical/list price on the store page. Check the store before buying. Gift cards can be any amount.</p>`,'guide');
+  <p class="count small">Prices and listed deals were checked December 3, 2026 and change often (especially around Black Friday). A Deals filter only shows items with a verified typical/list price on the store page. Check the store before buying. Gift cards can be any amount.</p>`,'guide');
   let band='all',deal='all',cat='All';
   const draw=()=>{const q=$('#q').value.trim().toLowerCase();
     const list=GIFTS.map((g,i)=>({...g,i})).filter(g=>{
